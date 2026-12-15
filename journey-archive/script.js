@@ -15,7 +15,7 @@ const events = [
   ["2026.03.31", "LINUX DO", "加入 Linux.do 社区，持续关注开发者工具与 AI 原生实践。", ["开源社区", "开发者"]],
   ["2026.04.07", "JINZHI", "加入金智机器人有限公司实习，把学习与项目实践带到真实工作场景。", ["实习", "机器人"]],
   ["2026.06.25", "SERVICE 17", "第 17 届服创赛获东部赛区一等奖，正在冲击国奖。", ["东部赛区一等奖", "冲击国奖"]],
-  ["NOW", "EXAM MODE", "正在备战 2027 考研，同时持续积累机器人与 AI 开发实践。", ["27 考研", "长期主义"]],
+  ["NOW","RESEARCH MODE","正在做四足机器人毕业设计，重点学习 VLA 与机器人学习。",["四足机器人","VLA"]],
 ];
 
 // Character-level phosphor accents. Indices include spaces and punctuation so
